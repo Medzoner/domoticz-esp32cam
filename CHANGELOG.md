@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/Medzoner/domoticz-esp32cam/compare/v0.1.9...v0.2.0) (2026-12-06)
+
+
+### Features
+
+* **hardware:** add 16 mm fisheye camera holder ([11864b8](https://github.com/Medzoner/domoticz-esp32cam/commit/11864b80c70185126a07a174ae6bf2f6b90296bd))
+
 ## [0.1.9](https://github.com/Medzoner/domoticz-esp32cam/compare/v0.1.8...v0.1.9) (2026-11-21)
 
 
